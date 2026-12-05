@@ -21,6 +21,38 @@ Our project explored how elevator deflection influences aircraft pitch and how f
 - Developed a multiple-input, single-output state-space model.
 - Created a closed-loop block diagram illustrating pitch control and disturbance rejection.
 
+## Turbulence Modeling
+
+The Dryden Spectral Model was used to represent vertical turbulence by transforming white noise into a correlated gust disturbance.
+
+![Dryden Filter]({{ site.baseurl }}/assets/Dryden_filter_block_diagram.png)
+
+*Figure 1. Dryden turbulence shaping filter.*
+
+## State-Space Model
+
+The aircraft governing equations were modified to incorporate vertical turbulence as an additional disturbance input.
+
+![State-Space Model]({{ site.baseurl }}/assets/State_space_model.png)
+
+*Figure 2. Modified aircraft state-space representation.*
+
+## Closed-Loop Pitch Control
+
+A closed-loop feedback system was developed conceptually to illustrate how elevator deflection can be adjusted in response to atmospheric disturbances.
+
+![Pitch Control Diagram]({{ site.baseurl }}/assets/pitch_control_block_diagram.png)
+
+*Figure 3. Closed-loop aircraft pitch control system with vertical turbulence.*
+
+## Frequency Response
+
+Our group also analyzed the aircraft's frequency response using transfer functions and Bode plots generated in MATLAB.
+
+![Bode Plots]({{ site.baseurl }}/assets/bode_plots.png)
+
+*Figure 4. Aircraft frequency response.*
+
 ## Engineering Concepts Applied
 
 - Ordinary differential equations
