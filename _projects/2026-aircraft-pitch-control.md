@@ -25,9 +25,7 @@ Our project explored how elevator deflection influences aircraft pitch and how f
 
 The Dryden Spectral Model was used to represent vertical turbulence by transforming white noise into a correlated gust disturbance.
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/Dryden_filter_block_diagram.png" width="60%">
-</p>
+![Dryden Filter]({{ site.baseurl }}/assets/images/Dryden_filter_block_diagram.png){: style="width:60%; display:block; margin:auto;"}
 
 *Figure 1. Dryden turbulence shaping filter.*
 
@@ -35,9 +33,7 @@ The Dryden Spectral Model was used to represent vertical turbulence by transform
 
 The aircraft governing equations were modified to incorporate vertical turbulence as an additional disturbance input.
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/State_space_model.png" width="70%">
-</p>
+![State-Space Model]({{ site.baseurl }}/assets/images/State_space_model.png){: style="width:70%; display:block; margin:auto;"}
 
 *Figure 2. Modified aircraft state-space representation.*
 
@@ -45,9 +41,7 @@ The aircraft governing equations were modified to incorporate vertical turbulenc
 
 A closed-loop feedback system was developed conceptually to illustrate how elevator deflection can be adjusted in response to atmospheric disturbances.
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/pitch_control_block_diagram.png" width="75%">
-</p>
+![Pitch Control Diagram]({{ site.baseurl }}/assets/images/pitch_control_block_diagram.png){: style="width:75%; display:block; margin:auto;"}
 
 *Figure 3. Closed-loop aircraft pitch control system with vertical turbulence.*
 
@@ -55,9 +49,7 @@ A closed-loop feedback system was developed conceptually to illustrate how eleva
 
 Our group also analyzed the aircraft's frequency response using transfer functions and Bode plots generated in MATLAB.
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/bode_plots.png" width="65%">
-</p>
+![Bode Plots]({{ site.baseurl }}/assets/images/bode_plots.png){: style="width:65%; display:block; margin:auto;"}
 
 *Figure 4. Aircraft frequency response.*
 
