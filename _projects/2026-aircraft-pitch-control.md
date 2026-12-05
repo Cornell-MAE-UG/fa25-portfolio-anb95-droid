@@ -25,7 +25,7 @@ Our project explored how elevator deflection influences aircraft pitch and how f
 
 The Dryden Spectral Model was used to represent vertical turbulence by transforming white noise into a correlated gust disturbance.
 
-![Dryden Filter]({{ site.baseurl }}/assets/Dryden_filter_block_diagram.png)
+![Dryden Filter](/fa25-portfolio-anb95-droid/assets/Dryden_filter_block_diagram.png)
 
 *Figure 1. Dryden turbulence shaping filter.*
 
@@ -33,7 +33,7 @@ The Dryden Spectral Model was used to represent vertical turbulence by transform
 
 The aircraft governing equations were modified to incorporate vertical turbulence as an additional disturbance input.
 
-![State-Space Model]({{ site.baseurl }}/assets/State_space_model.png)
+![State-Space Model](/fa25-portfolio-anb95-droid/assets/State_space_model.png)
 
 *Figure 2. Modified aircraft state-space representation.*
 
@@ -41,7 +41,7 @@ The aircraft governing equations were modified to incorporate vertical turbulenc
 
 A closed-loop feedback system was developed conceptually to illustrate how elevator deflection can be adjusted in response to atmospheric disturbances.
 
-![Pitch Control Diagram]({{ site.baseurl }}/assets/pitch_control_block_diagram.png)
+![Pitch Control Diagram](/fa25-portfolio-anb95-droid/assets/pitch_control_block_diagram.png)
 
 *Figure 3. Closed-loop aircraft pitch control system with vertical turbulence.*
 
@@ -49,7 +49,7 @@ A closed-loop feedback system was developed conceptually to illustrate how eleva
 
 Our group also analyzed the aircraft's frequency response using transfer functions and Bode plots generated in MATLAB.
 
-![Bode Plots]({{ site.baseurl }}/assets/bode_plots.png)
+![Bode Plots](/fa25-portfolio-anb95-droid/assets/bode_plots.png)
 
 *Figure 4. Aircraft frequency response.*
 
