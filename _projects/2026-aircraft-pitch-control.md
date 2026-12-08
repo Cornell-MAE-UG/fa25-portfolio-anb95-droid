@@ -25,33 +25,49 @@ Our project explored how elevator deflection influences aircraft pitch and how f
 
 The Dryden Spectral Model was used to represent vertical turbulence by transforming white noise into a correlated gust disturbance.
 
-![Dryden Filter]({{ '/assets/images/Dryden_filter_block_diagram.png' | relative_url }})
+<p style="text-align: center; margin: 24px 0;">
+  <img src="{{ '/assets/images/Dryden_filter_block_diagram.png' | relative_url }}" alt="Dryden Filter" style="width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto;">
+</p>
 
-*Figure 1. Dryden turbulence shaping filter.*
+<p style="text-align: center; font-size: 14px; font-style: italic; color: #666;">
+  Figure 1. Dryden turbulence shaping filter.
+</p>
 
 ## State-Space Model
 
 The aircraft governing equations were modified to incorporate vertical turbulence as an additional disturbance input.
 
-![State-Space Model]({{ '/assets/images/State_space_model.png' | relative_url }})
+<p style="text-align: center; margin: 24px 0;">
+  <img src="{{ '/assets/images/State_space_model.png' | relative_url }}" alt="State-Space Model" style="width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto;">
+</p>
 
-*Figure 2. Modified aircraft state-space representation.*
+<p style="text-align: center; font-size: 14px; font-style: italic; color: #666;">
+  Figure 2. Modified aircraft state-space representation.
+</p>
 
 ## Closed-Loop Pitch Control
 
 A closed-loop feedback system was developed conceptually to illustrate how elevator deflection can be adjusted in response to atmospheric disturbances.
 
-![Pitch Control Diagram]({{ '/assets/images/pitch_control_block_diagram.png' | relative_url }})
+<p style="text-align: center; margin: 24px 0;">
+  <img src="{{ '/assets/images/pitch_control_block_diagram.png' | relative_url }}" alt="Pitch Control Diagram" style="width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto;">
+</p>
 
-*Figure 3. Closed-loop aircraft pitch control system with vertical turbulence.*
+<p style="text-align: center; font-size: 14px; font-style: italic; color: #666;">
+  Figure 3. Closed-loop aircraft pitch control system with vertical turbulence.
+</p>
 
 ## Frequency Response
 
 Our group also analyzed the aircraft's frequency response using transfer functions and Bode plots generated in MATLAB.
 
-![Bode Plots]({{ '/assets/images/bode_plots.png' | relative_url }})
+<p style="text-align: center; margin: 24px 0;">
+  <img src="{{ '/assets/images/bode_plots.png' | relative_url }}" alt="Bode Plots" style="width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto;">
+</p>
 
-*Figure 4. Aircraft frequency response.*
+<p style="text-align: center; font-size: 14px; font-style: italic; color: #666;">
+  Figure 4. Aircraft frequency response.
+</p>
 
 ## Engineering Concepts Applied
 
