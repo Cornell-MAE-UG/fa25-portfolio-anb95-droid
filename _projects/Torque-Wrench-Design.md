@@ -1,9 +1,8 @@
-
 ---
 layout: project
-title: Torque Wrench Design & Structural Analysis
+title: "Torque Wrench Design & Structural Analysis"
 permalink: /projects/torque-wrench/
-description: Mechanical Design, Material Selection & Finite Element Analysis
+description: "Mechanical Design, Material Selection & Finite Element Analysis"
 technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture Mechanics, Fatigue Analysis]
 image: /assets/images/wrench-cad.png
 ---
