@@ -8,7 +8,7 @@ technologies: [Fusion 360, ANSYS, MATLAB, Granta, Material Selection, Fracture M
 image: /assets/images/wrench-cad.png
 ---
 
-<style>
+<style markdown="0">
 .wrench-page {
   width: 85vw;
   max-width: 900px;
@@ -304,7 +304,7 @@ image: /assets/images/wrench-cad.png
 }
 </style>
 
-<div class="wrench-page">
+<div class="wrench-page" markdown="0">
 
 <!-- ===== PROJECT OVERVIEW ===== -->
 
